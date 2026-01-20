@@ -1,0 +1,54 @@
+@import url('https://fonts.cdnfonts.com/css/sf-juggernaut-condensed');
+@import url('https://fonts.cdnfonts.com/css/glix');
+@import url('https://fonts.cdnfonts.com/css/vtcbaddrip');
+
+
+
+.idxx {
+  background: linear-gradient(to right, rgb(76, 255, 178) ,rgba(171, 152, 227, 0.552));
+  background-clip: text;
+}
+
+.head{
+    font-family: 'SF Juggernaut Condensed', sans-serif;
+}
+
+.subhead{
+ font-family: 'Glix', sans-serif;
+ padding: 10px 30px;
+                                                
+}
+
+.iconimg{
+
+    margin-left: 10px;
+    margin-top: 10px;
+    border-radius: 50% ;
+    
+   
+    
+}
+
+.smol{
+    font-family: 'Glix', sans-serif;
+    font-size: 13px;
+    background: linear-gradient(to right, rgb(255, 157, 0),rgb(203, 180, 108));
+}
+
+.hyplink{
+
+    color: rgba(0, 0, 0, 0.682);
+    font-family: 'VTCBadDrip', sans-serif;
+    box-shadow: ;
+
+}
+
+.vid{
+    border-radius: 20px;
+    
+}
+
+.map{
+        border-radius: 20px;
+
+}
